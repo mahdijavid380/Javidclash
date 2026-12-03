@@ -30,7 +30,7 @@ proxies:
   server: 127.0.0.1
   port: 443
   uuid: 00000000-0000-0000-0000-000000000000
-  network: 'tcp#[اطلاعیه؛ نود اتصال نیست] مدیر NIGHTLINE رایگان · مصرف: 259.9 MB /
+  network: 'tcp#[اطلاعیه؛ نود اتصال نیست] مدیر NIGHTLINE رایگان · مصرف: 260.1 MB /
     ∞ نامحدود'
   tls: false
   servername: 127.0.0.1
@@ -188,55 +188,7 @@ proxies:
       Host: nightline-free-c0077d65d1ab.orenking370.workers.dev
 - type: vless
   name: edmahdige-jablp8e8wq-826c5d9c
-  server: 108.162.198.14
-  port: 2053
-  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
-  network: ws
-  tls: true
-  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-- type: vless
-  name: edmahdige-jablp8e8wq-826c5d9c-2
-  server: 8.35.211.174
-  port: 2096
-  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
-  network: ws
-  tls: true
-  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-- type: vless
-  name: edmahdige-jablp8e8wq-826c5d9c-3
-  server: 104.19.2.150
-  port: 2087
-  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
-  network: ws
-  tls: true
-  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-- type: vless
-  name: edmahdige-jablp8e8wq-826c5d9c-4
-  server: 172.64.151.138
-  port: 2087
-  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
-  network: ws
-  tls: true
-  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-- type: vless
-  name: edmahdige-jablp8e8wq-826c5d9c-5
-  server: 104.19.168.91
+  server: 104.26.9.227
   port: 8443
   uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
   network: ws
@@ -247,8 +199,56 @@ proxies:
     headers:
       Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
 - type: vless
+  name: edmahdige-jablp8e8wq-826c5d9c-2
+  server: 104.17.146.203
+  port: 2087
+  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
+  network: ws
+  tls: true
+  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+- type: vless
+  name: edmahdige-jablp8e8wq-826c5d9c-3
+  server: 172.64.151.232
+  port: 443
+  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
+  network: ws
+  tls: true
+  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+- type: vless
+  name: edmahdige-jablp8e8wq-826c5d9c-4
+  server: 104.17.114.172
+  port: 2053
+  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
+  network: ws
+  tls: true
+  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+- type: vless
+  name: edmahdige-jablp8e8wq-826c5d9c-5
+  server: 104.19.39.103
+  port: 2083
+  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
+  network: ws
+  tls: true
+  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+- type: vless
   name: edmahdige-jablp8e8wq-826c5d9c-6
-  server: 172.64.83.69
+  server: 104.18.47.248
   port: 8443
   uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
   network: ws
@@ -260,19 +260,7 @@ proxies:
       Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
 - type: vless
   name: edmahdige-jablp8e8wq-826c5d9c-7
-  server: 8.39.125.105
-  port: 2083
-  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
-  network: ws
-  tls: true
-  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-- type: vless
-  name: edmahdige-jablp8e8wq-826c5d9c-8
-  server: 104.16.205.241
+  server: 188.164.248.171
   port: 2087
   uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
   network: ws
@@ -283,8 +271,20 @@ proxies:
     headers:
       Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
 - type: vless
+  name: edmahdige-jablp8e8wq-826c5d9c-8
+  server: 104.17.137.96
+  port: 2053
+  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
+  network: ws
+  tls: true
+  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+- type: vless
   name: edmahdige-jablp8e8wq-826c5d9c-9
-  server: 104.18.45.227
+  server: 104.18.45.167
   port: 2083
   uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
   network: ws
@@ -296,43 +296,7 @@ proxies:
       Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
 - type: vless
   name: edmahdige-jablp8e8wq-826c5d9c-10
-  server: 162.159.158.61
-  port: 2096
-  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
-  network: ws
-  tls: true
-  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-- type: vless
-  name: edmahdige-jablp8e8wq-826c5d9c-11
-  server: 8.39.125.36
-  port: 2096
-  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
-  network: ws
-  tls: true
-  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-- type: vless
-  name: edmahdige-jablp8e8wq-826c5d9c-12
-  server: 104.19.46.90
-  port: 2053
-  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
-  network: ws
-  tls: true
-  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-- type: vless
-  name: edmahdige-jablp8e8wq-826c5d9c-13
-  server: 162.159.46.154
+  server: 104.19.2.201
   port: 8443
   uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
   network: ws
@@ -343,20 +307,8 @@ proxies:
     headers:
       Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
 - type: vless
-  name: edmahdige-jablp8e8wq-826c5d9c-14
-  server: 172.67.156.19
-  port: 2053
-  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
-  network: ws
-  tls: true
-  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-- type: vless
-  name: edmahdige-jablp8e8wq-826c5d9c-15
-  server: 104.19.46.184
+  name: edmahdige-jablp8e8wq-826c5d9c-11
+  server: 104.18.35.51
   port: 443
   uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
   network: ws
@@ -367,9 +319,57 @@ proxies:
     headers:
       Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
 - type: vless
+  name: edmahdige-jablp8e8wq-826c5d9c-12
+  server: 172.64.229.18
+  port: 8443
+  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
+  network: ws
+  tls: true
+  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+- type: vless
+  name: edmahdige-jablp8e8wq-826c5d9c-13
+  server: 104.17.61.44
+  port: 2087
+  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
+  network: ws
+  tls: true
+  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+- type: vless
+  name: edmahdige-jablp8e8wq-826c5d9c-14
+  server: 104.16.218.156
+  port: 2087
+  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
+  network: ws
+  tls: true
+  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+- type: vless
+  name: edmahdige-jablp8e8wq-826c5d9c-15
+  server: 104.19.2.233
+  port: 8443
+  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
+  network: ws
+  tls: true
+  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+- type: vless
   name: edmahdige-jablp8e8wq-826c5d9c-16
-  server: 104.17.215.8
-  port: 2096
+  server: 162.159.38.102
+  port: 8443
   uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
   network: ws
   tls: true
