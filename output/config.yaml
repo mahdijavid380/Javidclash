@@ -17,6 +17,486 @@ dns:
   - https://1.1.1.1/dns-query
 proxies:
 - type: vless
+  name: edmahdige-jablp8e8wq-826c5d9c
+  server: 104.17.136.201
+  port: 443
+  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
+  network: ws
+  tls: true
+  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+- type: vless
+  name: edmahdige-jablp8e8wq-826c5d9c-2
+  server: 104.17.104.121
+  port: 2083
+  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
+  network: ws
+  tls: true
+  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+- type: vless
+  name: edmahdige-jablp8e8wq-826c5d9c-3
+  server: 162.159.38.200
+  port: 2083
+  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
+  network: ws
+  tls: true
+  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+- type: vless
+  name: edmahdige-jablp8e8wq-826c5d9c-4
+  server: 104.19.148.56
+  port: 2096
+  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
+  network: ws
+  tls: true
+  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+- type: vless
+  name: edmahdige-jablp8e8wq-826c5d9c-5
+  server: 188.164.248.9
+  port: 8443
+  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
+  network: ws
+  tls: true
+  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+- type: vless
+  name: edmahdige-jablp8e8wq-826c5d9c-6
+  server: 104.17.151.37
+  port: 2083
+  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
+  network: ws
+  tls: true
+  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+- type: vless
+  name: edmahdige-jablp8e8wq-826c5d9c-7
+  server: 104.16.146.152
+  port: 2083
+  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
+  network: ws
+  tls: true
+  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+- type: vless
+  name: edmahdige-jablp8e8wq-826c5d9c-8
+  server: 104.17.185.101
+  port: 2096
+  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
+  network: ws
+  tls: true
+  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+- type: vless
+  name: edmahdige-jablp8e8wq-826c5d9c-9
+  server: 172.66.2.11
+  port: 2083
+  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
+  network: ws
+  tls: true
+  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+- type: vless
+  name: edmahdige-jablp8e8wq-826c5d9c-10
+  server: 162.159.40.252
+  port: 2087
+  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
+  network: ws
+  tls: true
+  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+- type: vless
+  name: edmahdige-jablp8e8wq-826c5d9c-11
+  server: 104.17.132.148
+  port: 443
+  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
+  network: ws
+  tls: true
+  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+- type: vless
+  name: edmahdige-jablp8e8wq-826c5d9c-12
+  server: 104.17.174.220
+  port: 2083
+  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
+  network: ws
+  tls: true
+  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+- type: vless
+  name: edmahdige-jablp8e8wq-826c5d9c-13
+  server: 172.64.146.40
+  port: 2096
+  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
+  network: ws
+  tls: true
+  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+- type: vless
+  name: edmahdige-jablp8e8wq-826c5d9c-14
+  server: 162.159.152.0
+  port: 2053
+  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
+  network: ws
+  tls: true
+  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+- type: vless
+  name: edmahdige-jablp8e8wq-826c5d9c-15
+  server: 104.17.178.35
+  port: 2087
+  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
+  network: ws
+  tls: true
+  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+- type: vless
+  name: edmahdige-jablp8e8wq-826c5d9c-16
+  server: 162.159.39.83
+  port: 2087
+  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
+  network: ws
+  tls: true
+  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
+- type: vless
+  name: cfnew-node-mainorenk-ede86260
+  server: cfnew-node-mainorenking.enzonic.dev
+  port: 443
+  uuid: 09f7dedb-b597-485d-a488-4c9e21c1ba7d
+  network: ws
+  tls: true
+  servername: cfnew-node-mainorenking.enzonic.dev
+  ws-opts:
+    path: /?ed=2048#原生地址-01
+    headers:
+      Host: cfnew-node-mainorenking.enzonic.dev
+- type: vless
+  name: cfnew-node-mainorenk-ede86260-2
+  server: cloudflare.182682.xyz
+  port: 443
+  uuid: 09f7dedb-b597-485d-a488-4c9e21c1ba7d
+  network: ws
+  tls: true
+  servername: cfnew-node-mainorenking.enzonic.dev
+  ws-opts:
+    path: /?ed=2048#优选域名-01
+    headers:
+      Host: cfnew-node-mainorenking.enzonic.dev
+- type: vless
+  name: cfnew-node-mainorenk-ede86260-3
+  server: cf.0sm.com
+  port: 443
+  uuid: 09f7dedb-b597-485d-a488-4c9e21c1ba7d
+  network: ws
+  tls: true
+  servername: cfnew-node-mainorenking.enzonic.dev
+  ws-opts:
+    path: /?ed=2048#优选域名-02
+    headers:
+      Host: cfnew-node-mainorenking.enzonic.dev
+- type: vless
+  name: cfnew-node-mainorenk-ede86260-4
+  server: cf.090227.xyz
+  port: 443
+  uuid: 09f7dedb-b597-485d-a488-4c9e21c1ba7d
+  network: ws
+  tls: true
+  servername: cfnew-node-mainorenking.enzonic.dev
+  ws-opts:
+    path: /?ed=2048#优选域名-03
+    headers:
+      Host: cfnew-node-mainorenking.enzonic.dev
+- type: vless
+  name: cfnew-node-mainorenk-ede86260-5
+  server: cfip.1323123.xyz
+  port: 443
+  uuid: 09f7dedb-b597-485d-a488-4c9e21c1ba7d
+  network: ws
+  tls: true
+  servername: cfnew-node-mainorenking.enzonic.dev
+  ws-opts:
+    path: /?ed=2048#优选域名-04
+    headers:
+      Host: cfnew-node-mainorenking.enzonic.dev
+- type: vless
+  name: cfnew-node-mainorenk-ede86260-6
+  server: cnamefuckxxs.yuchen.icu
+  port: 443
+  uuid: 09f7dedb-b597-485d-a488-4c9e21c1ba7d
+  network: ws
+  tls: true
+  servername: cfnew-node-mainorenking.enzonic.dev
+  ws-opts:
+    path: /?ed=2048#优选域名-05
+    headers:
+      Host: cfnew-node-mainorenking.enzonic.dev
+- type: vless
+  name: cfnew-node-mainorenk-ede86260-7
+  server: cloudflare-ip.mofashi.ltd
+  port: 443
+  uuid: 09f7dedb-b597-485d-a488-4c9e21c1ba7d
+  network: ws
+  tls: true
+  servername: cfnew-node-mainorenking.enzonic.dev
+  ws-opts:
+    path: /?ed=2048#优选域名-06
+    headers:
+      Host: cfnew-node-mainorenking.enzonic.dev
+- type: vless
+  name: cfnew-node-mainorenk-ede86260-8
+  server: cdn.tzpro.xyz
+  port: 443
+  uuid: 09f7dedb-b597-485d-a488-4c9e21c1ba7d
+  network: ws
+  tls: true
+  servername: cfnew-node-mainorenking.enzonic.dev
+  ws-opts:
+    path: /?ed=2048#优选域名-07
+    headers:
+      Host: cfnew-node-mainorenking.enzonic.dev
+- type: vless
+  name: cfnew-node-mainorenk-ede86260-9
+  server: cf.877771.xyz
+  port: 443
+  uuid: 09f7dedb-b597-485d-a488-4c9e21c1ba7d
+  network: ws
+  tls: true
+  servername: cfnew-node-mainorenking.enzonic.dev
+  ws-opts:
+    path: /?ed=2048#优选域名-08
+    headers:
+      Host: cfnew-node-mainorenking.enzonic.dev
+- type: vless
+  name: cfnew-node-mainorenk-ede86260-10
+  server: 104.18.44.243
+  port: 443
+  uuid: 09f7dedb-b597-485d-a488-4c9e21c1ba7d
+  network: ws
+  tls: true
+  servername: cfnew-node-mainorenking.enzonic.dev
+  ws-opts:
+    path: /?ed=2048#移动-HKG-01
+    headers:
+      Host: cfnew-node-mainorenking.enzonic.dev
+- type: vless
+  name: cfnew-node-mainorenk-ede86260-11
+  server: 104.17.165.206
+  port: 443
+  uuid: 09f7dedb-b597-485d-a488-4c9e21c1ba7d
+  network: ws
+  tls: true
+  servername: cfnew-node-mainorenking.enzonic.dev
+  ws-opts:
+    path: /?ed=2048#移动-HKG-02
+    headers:
+      Host: cfnew-node-mainorenking.enzonic.dev
+- type: vless
+  name: cfnew-node-mainorenk-ede86260-12
+  server: 104.17.159.138
+  port: 443
+  uuid: 09f7dedb-b597-485d-a488-4c9e21c1ba7d
+  network: ws
+  tls: true
+  servername: cfnew-node-mainorenking.enzonic.dev
+  ws-opts:
+    path: /?ed=2048#移动-HKG-03
+    headers:
+      Host: cfnew-node-mainorenking.enzonic.dev
+- type: vless
+  name: cfnew-node-mainorenk-ede86260-13
+  server: 104.17.49.31
+  port: 443
+  uuid: 09f7dedb-b597-485d-a488-4c9e21c1ba7d
+  network: ws
+  tls: true
+  servername: cfnew-node-mainorenking.enzonic.dev
+  ws-opts:
+    path: /?ed=2048#移动-HKG-04
+    headers:
+      Host: cfnew-node-mainorenking.enzonic.dev
+- type: vless
+  name: cfnew-node-mainorenk-ede86260-14
+  server: 104.17.212.2
+  port: 443
+  uuid: 09f7dedb-b597-485d-a488-4c9e21c1ba7d
+  network: ws
+  tls: true
+  servername: cfnew-node-mainorenking.enzonic.dev
+  ws-opts:
+    path: /?ed=2048#移动-HKG-05
+    headers:
+      Host: cfnew-node-mainorenking.enzonic.dev
+- type: vless
+  name: cfnew-node-mainorenk-ede86260-15
+  server: 172.67.76.163
+  port: 443
+  uuid: 09f7dedb-b597-485d-a488-4c9e21c1ba7d
+  network: ws
+  tls: true
+  servername: cfnew-node-mainorenking.enzonic.dev
+  ws-opts:
+    path: /?ed=2048#联通-HKG-01
+    headers:
+      Host: cfnew-node-mainorenking.enzonic.dev
+- type: vless
+  name: cfnew-node-mainorenk-ede86260-16
+  server: 104.17.142.59
+  port: 443
+  uuid: 09f7dedb-b597-485d-a488-4c9e21c1ba7d
+  network: ws
+  tls: true
+  servername: cfnew-node-mainorenking.enzonic.dev
+  ws-opts:
+    path: /?ed=2048#联通-SJC-01
+    headers:
+      Host: cfnew-node-mainorenking.enzonic.dev
+- type: vless
+  name: cfnew-node-mainorenk-ede86260-17
+  server: 104.21.47.145
+  port: 443
+  uuid: 09f7dedb-b597-485d-a488-4c9e21c1ba7d
+  network: ws
+  tls: true
+  servername: cfnew-node-mainorenking.enzonic.dev
+  ws-opts:
+    path: /?ed=2048#联通-HKG-02
+    headers:
+      Host: cfnew-node-mainorenking.enzonic.dev
+- type: vless
+  name: cfnew-node-mainorenk-ede86260-18
+  server: 104.17.145.116
+  port: 443
+  uuid: 09f7dedb-b597-485d-a488-4c9e21c1ba7d
+  network: ws
+  tls: true
+  servername: cfnew-node-mainorenking.enzonic.dev
+  ws-opts:
+    path: /?ed=2048#联通-SJC-02
+    headers:
+      Host: cfnew-node-mainorenking.enzonic.dev
+- type: vless
+  name: cfnew-node-mainorenk-ede86260-19
+  server: 104.18.24.177
+  port: 443
+  uuid: 09f7dedb-b597-485d-a488-4c9e21c1ba7d
+  network: ws
+  tls: true
+  servername: cfnew-node-mainorenking.enzonic.dev
+  ws-opts:
+    path: /?ed=2048#联通-HKG-03
+    headers:
+      Host: cfnew-node-mainorenking.enzonic.dev
+- type: vless
+  name: cfnew-node-mainorenk-ede86260-20
+  server: 172.64.150.232
+  port: 443
+  uuid: 09f7dedb-b597-485d-a488-4c9e21c1ba7d
+  network: ws
+  tls: true
+  servername: cfnew-node-mainorenking.enzonic.dev
+  ws-opts:
+    path: /?ed=2048#电信-SIN-01
+    headers:
+      Host: cfnew-node-mainorenking.enzonic.dev
+- type: vless
+  name: cfnew-node-mainorenk-ede86260-21
+  server: 172.64.149.231
+  port: 443
+  uuid: 09f7dedb-b597-485d-a488-4c9e21c1ba7d
+  network: ws
+  tls: true
+  servername: cfnew-node-mainorenking.enzonic.dev
+  ws-opts:
+    path: /?ed=2048#电信-SIN-02
+    headers:
+      Host: cfnew-node-mainorenking.enzonic.dev
+- type: vless
+  name: cfnew-node-mainorenk-ede86260-22
+  server: 104.18.36.13
+  port: 443
+  uuid: 09f7dedb-b597-485d-a488-4c9e21c1ba7d
+  network: ws
+  tls: true
+  servername: cfnew-node-mainorenking.enzonic.dev
+  ws-opts:
+    path: /?ed=2048#电信-SIN-03
+    headers:
+      Host: cfnew-node-mainorenking.enzonic.dev
+- type: vless
+  name: cfnew-node-mainorenk-ede86260-23
+  server: 104.18.46.230
+  port: 443
+  uuid: 09f7dedb-b597-485d-a488-4c9e21c1ba7d
+  network: ws
+  tls: true
+  servername: cfnew-node-mainorenking.enzonic.dev
+  ws-opts:
+    path: /?ed=2048#电信-SIN-04
+    headers:
+      Host: cfnew-node-mainorenking.enzonic.dev
+- type: vless
+  name: cfnew-node-mainorenk-ede86260-24
+  server: 104.18.44.82
+  port: 443
+  uuid: 09f7dedb-b597-485d-a488-4c9e21c1ba7d
+  network: ws
+  tls: true
+  servername: cfnew-node-mainorenking.enzonic.dev
+  ws-opts:
+    path: /?ed=2048#电信-SIN-05
+    headers:
+      Host: cfnew-node-mainorenking.enzonic.dev
+- type: vless
   name: 127-0-0-1-443-9f89c84a
   server: 127.0.0.1
   port: 443
@@ -30,7 +510,7 @@ proxies:
   server: 127.0.0.1
   port: 443
   uuid: 00000000-0000-0000-0000-000000000000
-  network: 'tcp#[اطلاعیه؛ نود اتصال نیست] مدیر NIGHTLINE رایگان · مصرف: 260.5 MB /
+  network: 'tcp#[اطلاعیه؛ نود اتصال نیست] مدیر NIGHTLINE رایگان · مصرف: 260.6 MB /
     ∞ نامحدود'
   tls: false
   servername: 127.0.0.1
@@ -186,219 +666,12 @@ proxies:
     path: /?ed=2048
     headers:
       Host: nightline-free-c0077d65d1ab.orenking370.workers.dev
-- type: vless
-  name: edmahdige-jablp8e8wq-826c5d9c
-  server: 172.64.83.205
-  port: 2083
-  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
-  network: ws
-  tls: true
-  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-- type: vless
-  name: edmahdige-jablp8e8wq-826c5d9c-2
-  server: 104.18.33.203
-  port: 2083
-  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
-  network: ws
-  tls: true
-  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-- type: vless
-  name: edmahdige-jablp8e8wq-826c5d9c-3
-  server: 104.18.47.15
-  port: 443
-  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
-  network: ws
-  tls: true
-  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-- type: vless
-  name: edmahdige-jablp8e8wq-826c5d9c-4
-  server: 172.67.156.105
-  port: 2083
-  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
-  network: ws
-  tls: true
-  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-- type: vless
-  name: edmahdige-jablp8e8wq-826c5d9c-5
-  server: 104.18.35.77
-  port: 2083
-  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
-  network: ws
-  tls: true
-  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-- type: vless
-  name: edmahdige-jablp8e8wq-826c5d9c-6
-  server: 8.35.211.210
-  port: 8443
-  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
-  network: ws
-  tls: true
-  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-- type: vless
-  name: edmahdige-jablp8e8wq-826c5d9c-7
-  server: 104.17.59.67
-  port: 2096
-  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
-  network: ws
-  tls: true
-  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-- type: vless
-  name: edmahdige-jablp8e8wq-826c5d9c-8
-  server: 104.20.30.141
-  port: 2087
-  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
-  network: ws
-  tls: true
-  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-- type: vless
-  name: edmahdige-jablp8e8wq-826c5d9c-9
-  server: 172.64.67.234
-  port: 2053
-  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
-  network: ws
-  tls: true
-  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-- type: vless
-  name: edmahdige-jablp8e8wq-826c5d9c-10
-  server: 172.64.67.88
-  port: 2096
-  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
-  network: ws
-  tls: true
-  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-- type: vless
-  name: edmahdige-jablp8e8wq-826c5d9c-11
-  server: 104.17.113.70
-  port: 443
-  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
-  network: ws
-  tls: true
-  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-- type: vless
-  name: edmahdige-jablp8e8wq-826c5d9c-12
-  server: 172.67.75.42
-  port: 2083
-  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
-  network: ws
-  tls: true
-  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-- type: vless
-  name: edmahdige-jablp8e8wq-826c5d9c-13
-  server: 172.67.163.8
-  port: 2087
-  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
-  network: ws
-  tls: true
-  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-- type: vless
-  name: edmahdige-jablp8e8wq-826c5d9c-14
-  server: 162.159.152.237
-  port: 2053
-  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
-  network: ws
-  tls: true
-  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-- type: vless
-  name: edmahdige-jablp8e8wq-826c5d9c-15
-  server: 172.67.251.47
-  port: 8443
-  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
-  network: ws
-  tls: true
-  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-- type: vless
-  name: edmahdige-jablp8e8wq-826c5d9c-16
-  server: 104.19.52.138
-  port: 2087
-  uuid: eb95d3db-aee1-47e6-a57a-cbb59014e47d
-  network: ws
-  tls: true
-  servername: edmahdige.jablp8e8wqfewvp70fp.workers.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: edmahdige.jablp8e8wqfewvp70fp.workers.dev
 proxy-groups:
 - name: 🔰 انتخاب پروکسی
   type: select
   proxies:
   - ♻️ خودکار
   - DIRECT
-  - 127-0-0-1-443-9f89c84a
-  - 127-0-0-1-443-9f89c84a-2
-  - 127-0-0-1-443-9f89c84a-3
-  - nightline-free-c0077-8b403e09
-  - nightline-free-c0077-8b403e09-2
-  - nightline-free-c0077-8b403e09-3
-  - nightline-free-c0077-8b403e09-4
-  - nightline-free-c0077-8b403e09-5
-  - nightline-free-c0077-8b403e09-6
-  - nightline-free-c0077-8b403e09-7
-  - nightline-free-c0077-8b403e09-8
-  - nightline-free-c0077-8b403e09-9
-  - nightline-free-c0077-8b403e09-10
-  - nightline-free-c0077-8b403e09-11
-  - nightline-free-c0077-8b403e09-12
   - edmahdige-jablp8e8wq-826c5d9c
   - edmahdige-jablp8e8wq-826c5d9c-2
   - edmahdige-jablp8e8wq-826c5d9c-3
@@ -415,27 +688,51 @@ proxy-groups:
   - edmahdige-jablp8e8wq-826c5d9c-14
   - edmahdige-jablp8e8wq-826c5d9c-15
   - edmahdige-jablp8e8wq-826c5d9c-16
+  - cfnew-node-mainorenk-ede86260
+  - cfnew-node-mainorenk-ede86260-2
+  - cfnew-node-mainorenk-ede86260-3
+  - cfnew-node-mainorenk-ede86260-4
+  - cfnew-node-mainorenk-ede86260-5
+  - cfnew-node-mainorenk-ede86260-6
+  - cfnew-node-mainorenk-ede86260-7
+  - cfnew-node-mainorenk-ede86260-8
+  - cfnew-node-mainorenk-ede86260-9
+  - cfnew-node-mainorenk-ede86260-10
+  - cfnew-node-mainorenk-ede86260-11
+  - cfnew-node-mainorenk-ede86260-12
+  - cfnew-node-mainorenk-ede86260-13
+  - cfnew-node-mainorenk-ede86260-14
+  - cfnew-node-mainorenk-ede86260-15
+  - cfnew-node-mainorenk-ede86260-16
+  - cfnew-node-mainorenk-ede86260-17
+  - cfnew-node-mainorenk-ede86260-18
+  - cfnew-node-mainorenk-ede86260-19
+  - cfnew-node-mainorenk-ede86260-20
+  - cfnew-node-mainorenk-ede86260-21
+  - cfnew-node-mainorenk-ede86260-22
+  - cfnew-node-mainorenk-ede86260-23
+  - cfnew-node-mainorenk-ede86260-24
+  - 127-0-0-1-443-9f89c84a
+  - 127-0-0-1-443-9f89c84a-2
+  - 127-0-0-1-443-9f89c84a-3
+  - nightline-free-c0077-8b403e09
+  - nightline-free-c0077-8b403e09-2
+  - nightline-free-c0077-8b403e09-3
+  - nightline-free-c0077-8b403e09-4
+  - nightline-free-c0077-8b403e09-5
+  - nightline-free-c0077-8b403e09-6
+  - nightline-free-c0077-8b403e09-7
+  - nightline-free-c0077-8b403e09-8
+  - nightline-free-c0077-8b403e09-9
+  - nightline-free-c0077-8b403e09-10
+  - nightline-free-c0077-8b403e09-11
+  - nightline-free-c0077-8b403e09-12
 - name: ♻️ خودکار
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 127-0-0-1-443-9f89c84a
-  - 127-0-0-1-443-9f89c84a-2
-  - 127-0-0-1-443-9f89c84a-3
-  - nightline-free-c0077-8b403e09
-  - nightline-free-c0077-8b403e09-2
-  - nightline-free-c0077-8b403e09-3
-  - nightline-free-c0077-8b403e09-4
-  - nightline-free-c0077-8b403e09-5
-  - nightline-free-c0077-8b403e09-6
-  - nightline-free-c0077-8b403e09-7
-  - nightline-free-c0077-8b403e09-8
-  - nightline-free-c0077-8b403e09-9
-  - nightline-free-c0077-8b403e09-10
-  - nightline-free-c0077-8b403e09-11
-  - nightline-free-c0077-8b403e09-12
   - edmahdige-jablp8e8wq-826c5d9c
   - edmahdige-jablp8e8wq-826c5d9c-2
   - edmahdige-jablp8e8wq-826c5d9c-3
@@ -452,6 +749,45 @@ proxy-groups:
   - edmahdige-jablp8e8wq-826c5d9c-14
   - edmahdige-jablp8e8wq-826c5d9c-15
   - edmahdige-jablp8e8wq-826c5d9c-16
+  - cfnew-node-mainorenk-ede86260
+  - cfnew-node-mainorenk-ede86260-2
+  - cfnew-node-mainorenk-ede86260-3
+  - cfnew-node-mainorenk-ede86260-4
+  - cfnew-node-mainorenk-ede86260-5
+  - cfnew-node-mainorenk-ede86260-6
+  - cfnew-node-mainorenk-ede86260-7
+  - cfnew-node-mainorenk-ede86260-8
+  - cfnew-node-mainorenk-ede86260-9
+  - cfnew-node-mainorenk-ede86260-10
+  - cfnew-node-mainorenk-ede86260-11
+  - cfnew-node-mainorenk-ede86260-12
+  - cfnew-node-mainorenk-ede86260-13
+  - cfnew-node-mainorenk-ede86260-14
+  - cfnew-node-mainorenk-ede86260-15
+  - cfnew-node-mainorenk-ede86260-16
+  - cfnew-node-mainorenk-ede86260-17
+  - cfnew-node-mainorenk-ede86260-18
+  - cfnew-node-mainorenk-ede86260-19
+  - cfnew-node-mainorenk-ede86260-20
+  - cfnew-node-mainorenk-ede86260-21
+  - cfnew-node-mainorenk-ede86260-22
+  - cfnew-node-mainorenk-ede86260-23
+  - cfnew-node-mainorenk-ede86260-24
+  - 127-0-0-1-443-9f89c84a
+  - 127-0-0-1-443-9f89c84a-2
+  - 127-0-0-1-443-9f89c84a-3
+  - nightline-free-c0077-8b403e09
+  - nightline-free-c0077-8b403e09-2
+  - nightline-free-c0077-8b403e09-3
+  - nightline-free-c0077-8b403e09-4
+  - nightline-free-c0077-8b403e09-5
+  - nightline-free-c0077-8b403e09-6
+  - nightline-free-c0077-8b403e09-7
+  - nightline-free-c0077-8b403e09-8
+  - nightline-free-c0077-8b403e09-9
+  - nightline-free-c0077-8b403e09-10
+  - nightline-free-c0077-8b403e09-11
+  - nightline-free-c0077-8b403e09-12
 - name: 🇮🇷 سرویس‌های ایرانی
   type: select
   proxies:
